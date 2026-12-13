@@ -1,0 +1,18 @@
+# LaTeX sources & build artifacts (keep compiled .pdf reports tracked)
+build/
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
